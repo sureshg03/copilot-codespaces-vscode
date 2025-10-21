@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 6% 12%;
+
+    --primary: 274 86% 36%; /* Royal Purple #6A0DAD */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 255 56% 95%; /* Soft Lavender #E9E4F9 */
+    --secondary-foreground: 240 6% 12%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 5% 35%;
+
+    --accent: 255 56% 95%;
+    --accent-foreground: 240 6% 12%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 274 86% 36%;
+
+    --radius: 1rem; /* rounded-2xl */
+  }
+
+  .dark {
+    --background: 240 6% 8%;
+    --foreground: 0 0% 100%;
+
+    --muted: 240 6% 14%;
+    --muted-foreground: 240 5% 64%;
+
+    --secondary: 274 37% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 274 37% 22%;
+    --accent-foreground: 0 0% 100%;
+
+    --border: 240 5% 18%;
+    --input: 240 5% 18%;
+    --ring: 274 86% 45%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter Variable', 'Inter', 'Poppins', system-ui, -apple-system,
+      Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: theme('colors.white');
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #6A0DAD;
+    border-radius: 9999px;
+  }
+}
