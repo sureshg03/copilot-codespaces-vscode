@@ -9,9 +9,9 @@
   Add your open source license, GitHub uses the MIT license.
 -->
 
-# Code with GitHub Copilot
+# Client Portal for Freelancers (Static Demo)
 
-_GitHub Copilot can help you code by offering autocomplete-style suggestions right in VS Code and Codespaces._
+Premium CRM-style client portal built with React (Vite), Tailwind CSS, Framer Motion and ShadCN-like UI components. The app is a static, client-side demo showcasing dashboards for Client, Freelancer and Admin personas with AI-assisted summaries.
 
 </header>
 
@@ -21,9 +21,39 @@ _GitHub Copilot can help you code by offering autocomplete-style suggestions rig
   and tell the learner why they should take the course.
 -->
 
-## Welcome
+## Getting Started
 
-GitHub Copilot can help you code by offering autocomplete-style suggestions. You can learn how GitHub Copilot works, and what to consider while using GitHub Copilot. GitHub Copilot analyzes the context in the file you are editing, as well as related files, and offers suggestions from within your text editor. GitHub Copilot is powered by OpenAI Codex, a new AI system created by OpenAI.
+Prereqs: Node 18+
+
+```bash
+cd app
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`.
+
+## Build
+
+```bash
+npm run build && npm run preview
+```
+
+## Design System
+
+- Primary: Royal Purple `#6A0DAD`
+- Secondary: Soft Lavender `#E9E4F9`
+- Base: White `#FFFFFF`
+- Text: Charcoal `#1E1E1E`
+- Radius: rounded-2xl default
+
+## Features
+
+- Client, Freelancer, Admin dashboards
+- Command Palette (Cmd/Ctrl + K)
+- Notification toasts simulation
+- Static AI summaries with optional `VITE_OPENAI_API_KEY`
+- Responsive, accessible components
 
 - **Who this is for**: Developers, DevOps Engineers, Software development managers, Testers.
 - **What you'll learn**: How to install Copilot into a Codespace, accept suggestions from code, accept suggestions from comments.
